@@ -1,0 +1,7 @@
+.box {
+  height: 220px;
+}
+
+ol > li:last-child {
+  border-bottom: 2px solid var(--color-white);
+}

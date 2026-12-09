@@ -1,0 +1,176 @@
+/* CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* CSS Variables */
+:root {
+  --color-white: white;
+  --font-size-1-5: 1.5rem;
+  --border-radius-5: 5px;
+  --box-width-400: 400px;
+  --box-width-300: 300px;
+  --color-blue: rgb(0, 136, 255);
+  --color-red: #ff0000;
+  --color-green: green;
+  --header-height: 80px;
+}
+
+/* Flexbox */
+.flex {
+  display: flex;
+}
+
+.f-d-c {
+  flex-direction: column;
+}
+
+.j-c-c {
+  justify-content: center;
+}
+.j-c-e {
+  justify-content: end;
+}
+
+.j-c-s-e {
+  justify-content: space-evenly;
+}
+
+.j-c-s-a {
+  justify-content: space-around;
+}
+
+.j-c-s-b {
+  justify-content: space-between;
+}
+
+.a-i-c {
+  align-items: center;
+}
+
+.a-i-e {
+  align-items: end;
+}
+
+.a-s-e {
+  align-self: flex-end;
+}
+
+.a-s-c {
+  align-self: center;
+}
+
+.a-s-s {
+  align-self: start;
+}
+
+/* Reusable */
+.m-h-100vh {
+  min-height: 100vh;
+}
+
+.box {
+  border: 1px solid var(--color-blue);
+  width: var(--box-width-400);
+  border-radius: var(--border-radius-5);
+  padding: 15px;
+}
+
+.title {
+  color: var(--color-blue);
+}
+
+/* margins */
+.mt-5 {
+  margin-top: 5px;
+}
+
+.mt-10 {
+  margin-top: 10px;
+}
+
+.mt-20 {
+  margin-top: 20px;
+}
+
+/* forms */
+
+.input,
+textarea {
+  padding: 7px;
+  border: 1px solid var(--color-blue);
+  border-radius: var(--border-radius-5);
+}
+
+.input {
+  height: 40px;
+  width: 70%;
+}
+
+textarea {
+  width: 80%;
+  height: 160px;
+}
+
+.button {
+  font-size: 1rem;
+  color: var(--color-white);
+  background-color: var(--color-blue);
+  border: none;
+  border-radius: var(--border-radius-5);
+  min-width: 180px;
+  height: 35px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 50ms linear;
+}
+
+.button:hover {
+  transform: scale(108%);
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-blue);
+  transition: transform 30ms linear;
+}
+
+a:hover {
+  transform: scale(104%);
+  color: var(--color-red);
+}
+
+/* Colors */
+.color-red {
+  color: var(--color-red);
+}
+
+.color-green {
+  color: var(--color-green);
+}
+
+.color-white {
+  color: var(--color-white);
+}
+
+.color-blue {
+  color: var(--color-blue);
+}
+
+/* Navbar */
+header {
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  height: var(--header-height);
+  background-color: var(--color-blue);
+  padding: 0px 30px;
+}
+
+ol {
+  list-style-type: none;
+  column-gap: 30px;
+}
