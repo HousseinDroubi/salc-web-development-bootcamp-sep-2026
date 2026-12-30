@@ -34,18 +34,14 @@ interactive user interfaces—primarily for web applications—using reusable,
 self-contained UI pieces called components.
 
 6- DOM vs VDOM (Find more in i_1.png):
-    a) in Vanilla HTML, CSS and JS:
-    When working with vanilla html, css and js, any change in the DOM (like
-    appendChild, removeChild, updated innerHTML, update innerText) will have
-    to re-render the whole tree, which very slow.
+	 a) DOM (Document Object Model): The real, live tree of HTML elements maintained by the browser.
+	 Updating it directly affects what is shown on the screen, and frequent or large-scale changes can trigger
+	 expensive layout and repaint work.
 
-    b) In React:
-        1) VDOM (Virtual DOM) is a lightweight, in-memory JavaScript copy of the Real DOM used by React.
-        2) React has two version of VDOM:
-            * Previous VDOM: The Previous VDOM: A snapshot of what the UI looked like right before the state or data changed.
-            * The New VDOM: The updated Virtual DOM generated after the state or data changed.
-        How does react update the DOM:
-        When the When data changes, React updates the VDOM first, compares it with the previous version of VDOM to find the exact differences (diffing), and then surgically updates only those specific elements in the Real DOM (reconciliation), so it does not re-render the whole tree.
+	b) VDOM (Virtual DOM): A lightweight JavaScript copy of the real DOM kept in memory by libraries like React.
+	When data changes, the library builds a new VDOM, compares it against the previous VDOM (diffing) to find the
+	exact differences, and applies only those minimal updates to the real DOM.
+You can see an example in i1.png
 
 7- All components must be wrapped in a single container
 
